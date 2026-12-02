@@ -1,0 +1,11 @@
+{
+  "name": "musso-seguros-web",
+  "version": "1.0.0",
+  "description": "Sitio web institucional y cotizador de Musso Seguros - Organización Musso Sancor Seguros (Luján, Buenos Aires)",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["seguros", "lujan", "sancor-seguros", "musso-seguros"],
+  "author": "Picture Web Dev"
+}

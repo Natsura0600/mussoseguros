@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Musso Seguros | Organización Musso — Sancor Seguros en Luján</title>
+  <meta name="description" content="Asesoramiento integral en seguros patrimoniales, automotor, hogar, vida, empresas y agro en Luján, Buenos Aires. Representantes oficiales Grupo Sancor Seguros." />
+  <meta name="theme-color" content="#0c1f3f" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Musso Seguros — Organización Musso | Luján" />
+  <meta property="og:description" content="Protegé tu auto, tu hogar y tu empresa con respaldo Sancor Seguros y atención personalizada en Mariano Moreno 760, Luján." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span class="topbar-item">📍 Mariano Moreno 760, Luján (B6700), Buenos Aires</span>
+        <span class="topbar-item">📞 <a href="tel:+542323422175">(02323) 42-2175</a></span>
+        <span class="topbar-item">🕒 Lun a Vie de 8:30 a 16:30 hs</span>
+      </div>
+      <span class="topbar-badge">Organización Oficial · Grupo Sancor Seguros</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#" class="logo-group" aria-label="Musso Seguros Inicio">
+        <div class="logo-mark">M</div>
+        <div class="logo-text">
+          <span class="logo-title">MUSSO SEGUROS</span>
+          <span class="logo-sub">Organización Musso · Sancor Seguros</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#coberturas">Coberturas</a></li>
+        <li><a href="#institucional">Institucional</a></li>
+        <li><a href="#siniestros">Siniestros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#cotizar" class="btn btn-primary">Cotizar Online</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="cotizar">
+    <div class="hero-bg" role="img" aria-label="Equipo de asesores profesionales de Musso Seguros"></div>
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow">
+          <span>★ 4.6/5 en Google · Respaldo Grupo Sancor Seguros</span>
+        </div>
+        <h1>Tranquilidad real para tu <span>familia, tu auto y tu empresa</span> en Luján.</h1>
+        <p class="hero-desc">
+          En <strong>Organización Musso</strong> combinamos décadas de trayectoria local con la solidez de las aseguradoras líderes del país. Te asesoramos cara a cara y respondemos cuando más lo necesitás.
+        </p>
+        <div class="hero-ctas">
+          <a href="#coberturas" class="btn btn-gold">Explorar Coberturas</a>
+          <a href="https://wa.me/5492323422175?text=Hola%20Musso%20Seguros,%20necesito%20asesoramiento." target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+            Hablar con un Asesor
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <strong>+30 años</strong>
+            <span>Trayectoria en Luján y zona</span>
+          </div>
+          <div class="trust-item">
+            <strong>100%</strong>
+            <span>Gestión integral de siniestros</span>
+          </div>
+          <div class="trust-item">
+            <strong>24/7</strong>
+            <span>Asistencia mecánica y urgencias</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Quote Form -->
+      <div class="quote-card">
+        <div class="quote-card-header">
+          <h3>Cotizá tu seguro en minutos</h3>
+          <p>Completá tus datos y un productor matriculado te responde por WhatsApp.</p>
+        </div>
+        <form id="quoteForm">
+          <div class="form-group">
+            <label for="nombre">Nombre y Apellido</label>
+            <input type="text" id="nombre" class="form-control" placeholder="Ej. Martín Gómez" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="telefono">Teléfono / WhatsApp</label>
+              <input type="tel" id="telefono" class="form-control" placeholder="Ej. 2323 55-1234" required />
+            </div>
+            <div class="form-group">
+              <label for="tipoSeguro">Tipo de Cobertura</label>
+              <select id="tipoSeguro" class="form-control" required>
+                <option value="Automotor / Pick-up">Automotor / Pick-up</option>
+                <option value="Hogar Combinado Familiar">Hogar</option>
+                <option value="Vida y Salud">Vida y Salud</option>
+                <option value="Accidentes Personales">Accidentes Personales</option>
+                <option value="Integral Comercio / Empresa">Integral Empresas</option>
+                <option value="ART / Empleados">ART / Empleados</option>
+                <option value="Agro / Grandes Riesgos">Agro / Grandes Riesgos</option>
+                <option value="Colegios e Instituciones">Colegios e Instituciones</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="detalle">Detalle del bien a asegurar (opcional)</label>
+            <input type="text" id="detalle" class="form-control" placeholder="Ej. Toyota Corolla 2023 / Local comercial en Luján" />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">
+            Solicitar Cotización por WhatsApp →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coberturas Section -->
+  <section class="section section-alt" id="coberturas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestras Soluciones</span>
+        <h2>Coberturas diseñadas a tu medida</h2>
+        <p>Planes flexibles para personas, familias, comercios, industrias e instituciones educativas con el respaldo técnico de Sancor Seguros.</p>
+      </div>
+
+      <div class="tabs-wrapper">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-filter="all">Todas las coberturas</button>
+          <button class="tab-btn" data-filter="personas">Personas</button>
+          <button class="tab-btn" data-filter="empresas">Empresas e Instituciones</button>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Card 1: Auto -->
+        <article class="coverage-card" data-category="personas">
+          <div class="card-img-wrap">
+            <img src="https://plus.unsplash.com/premium_photo-1673971700988-346588461fa7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Seguro Automotor Musso Seguros" loading="lazy" />
+            <span class="card-badge">Personas</span>
+          </div>
+          <div class="card-body">
+            <h3>Automotor y Pick-Ups</h3>
+            <p>Cobertura contra terceros completo, granizo, cristales, cerraduras y Todo Riesgo con franquicia adaptable.</p>
+            <ul class="card-features">
+              <li>Asistencia mecánica y remolque 24 hs</li>
+              <li>Cobertura de granizo e inundación</li>
+              <li>Extensión a países limítrofes sin cargo</li>
+            </ul>
+            <a href="#cotizar" data-quote-type="Automotor / Pick-up" class="card-link">Cotizar Auto →</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Hogar -->
+        <article class="coverage-card" data-category="personas">
+          <div class="card-img-wrap">
+            <img src="https://plus.unsplash.com/premium_photo-1661915661139-5b6a4e4a6fcc?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Seguro de Hogar Combinado Familiar" loading="lazy" />
+            <span class="card-badge">Personas</span>
+          </div>
+          <div class="card-body">
+            <h3>Hogar Combinado Familiar</h3>
+            <p>Protegé tu vivienda y todo lo que hay dentro frente a incendios, robos, daños por agua y electrodomésticos.</p>
+            <ul class="card-features">
+              <li>Incendio edificio y contenido general</li>
+              <li>Robo de bienes y tecnología en domicilio</li>
+              <li>Asistencia domiciliaria de urgencia</li>
+            </ul>
+            <a href="#cotizar" data-quote-type="Hogar Combinado Familiar" class="card-link">Cotizar Hogar →</a>
+          </div>
+        </article>
+
+        <!-- Card 3: Vida y Salud -->
+        <article class="coverage-card" data-category="personas">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1742522211724-3425d697bbf0?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Seguros de Vida y Salud Familiar" loading="lazy" />
+            <span class="card-badge">Personas</span>
+          </div>
+          <div class="card-body">
+            <h3>Vida, Salud y Accidentes</h3>
+            <p>Respaldo económico para vos y tus seres queridos ante imprevistos, intervenciones quirúrgicas o accidentes laborales.</p>
+            <ul class="card-features">
+              <li>Seguros de Vida individual y colectivo</li>
+              <li>Accidentes Personales para autónomos</li>
+              <li>Cobertura de salud de alta complejidad</li>
+            </ul>
+            <a href="#cotizar" data-quote-type="Vida y Salud" class="card-link">Consultar Planes →</a>
+          </div>
+        </article>
+
+        <!-- Card 4: Empresas Integral -->
+        <article class="coverage-card" data-category="empresas">
+          <div class="card-img-wrap">
+            <img src="https://elseguroenaccion.com.ar/wp-content/uploads/2016/07/image028.jpg" alt="Seguros Integrales para Empresas y Comercios" loading="lazy" />
+            <span class="card-badge">Empresas</span>
+          </div>
+          <div class="card-body">
+            <h3>Integral Comercio e Industria</h3>
+            <p>Continuidad operativa garantizada para pymes, locales comerciales, depósitos y plantas industriales.</p>
+            <ul class="card-features">
+              <li>Responsabilidad Civil comprensiva</li>
+              <li>Seguro técnico, mercaderías y flotas</li>
+              <li>Grandes Riesgos y Caución</li>
+            </ul>
+            <a href="#cotizar" data-quote-type="Integral Comercio / Empresa" class="card-link">Cotizar Empresa →</a>
+          </div>
+        </article>
+
+        <!-- Card 5: ART y Empleados -->
+        <article class="coverage-card" data-category="empresas">
+          <div class="card-img-wrap">
+            <img src="https://plus.unsplash.com/premium_photo-1683120730432-b5ea74bd9047?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Prevención ART y Seguros para Empleados" loading="lazy" />
+            <span class="card-badge">Empresas</span>
+          </div>
+          <div class="card-body">
+            <h3>ART, Empleados y Colegios</h3>
+            <p>Soluciones de Prevención ART, Vida Obligatorio y coberturas integrales diseñadas para instituciones educativas.</p>
+            <ul class="card-features">
+              <li>Prevención ART líder del mercado</li>
+              <li>Seguro escolar y responsabilidad civil</li>
+              <li>Asesoramiento en higiene y seguridad</li>
+            </ul>
+            <a href="#cotizar" data-quote-type="ART / Empleados" class="card-link">Solicitar Propuesta →</a>
+          </div>
+        </article>
+
+        <!-- Card 6: Agro -->
+        <article class="coverage-card" data-category="empresas">
+          <div class="card-img-wrap">
+            <img src="https://webinstitucional.blob.core.windows.net/master/2025/11/KV-San-Cristobal-000-copia-15AA-scaled.png" alt="Coberturas Agropecuarias y Grandes Riesgos" loading="lazy" />
+            <span class="card-badge">Agro & Grandes Riesgos</span>
+          </div>
+          <div class="card-body">
+            <h3>Agro y Maquinaria Agrícola</h3>
+            <p>Protección integral para el productor agropecuario de la región: cultivos, silobolsas, tractores y cosechadoras.</p>
+            <ul class="card-features">
+              <li>Granizo y adicionales climáticos</li>
+              <li>Maquinaria agrícola y transporte</li>
+              <li>Peritaje ágil en campo</li>
+            </ul>
+            <a href="#cotizar" data-quote-type="Agro / Grandes Riesgos" class="card-link">Consultar Agro →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Institucional Section -->
+  <section class="section" id="institucional">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img
+          src="https://elseguroenaccion.com.ar/wp-content/uploads/2016/07/image028.jpg"
+          alt="Oficinas comerciales de Organización Musso Seguros en Luján"
+          class="about-img-main"
+          loading="lazy"
+        />
+        <div class="about-floating-card">
+          <strong>Organización Musso</strong>
+          <span>Representantes oficiales de Grupo Sancor Seguros en Luján, Provincia de Buenos Aires.</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="section-tag">Institucional</span>
+        <h2>Un equipo local que te conoce por tu nombre</h2>
+        <p>
+          Desde nuestras oficinas en <strong>Mariano Moreno 760, Luján</strong>, acompañamos a familias, comerciantes, productores agropecuarios e industrias en cada decisión patrimonial.
+        </p>
+        <p>
+          Sabemos que contratar una póliza es apenas el comienzo: nuestro verdadero diferencial está en el seguimiento personalizado, la revisión periódica de sumas aseguradas frente a la inflación y la defensa activa de tus intereses ante cualquier siniestro.
+        </p>
+
+        <div class="pillars">
+          <div class="pillar-box">
+            <h4>Atención Presencial y Digital</h4>
+            <p>Te recibimos en nuestra oficina de Luján o resolvemos tus trámites 100% por WhatsApp.</p>
+          </div>
+          <div class="pillar-box">
+            <h4>Respaldo Sancor Seguros</h4>
+            <p>Operamos con el grupo asegurador número uno en solvencia y presencia federal de Argentina.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Siniestros Section -->
+  <section class="section section-alt" id="siniestros">
+    <div class="container">
+      <div class="claims-banner">
+        <div>
+          <span class="topbar-badge" style="margin-bottom: 12px; display: inline-block;">Asistencia al Asegurado</span>
+          <h3>¿Tuviste un siniestro o necesitás auxilio mecánico?</h3>
+          <p>
+            No estás solo frente a los trámites. Comunicate de inmediato con nuestro equipo de gestión de siniestros en Luján o solicitá asistencia mecánica las 24 horas en todo el país.
+          </p>
+        </div>
+        <div class="claims-actions">
+          <a href="https://wa.me/5492323422175?text=Hola%20Musso%20Seguros,%20necesito%20denunciar%20o%20consultar%20por%20un%20siniestro." target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+            Denunciar Siniestro por WhatsApp
+          </a>
+          <a href="tel:08007774643" class="btn btn-outline-light">
+            Auxilio Sancor 24hs: 0800-777-4643
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Map Section -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contacto y Ubicación</span>
+        <h2>Visitanos en nuestra oficina de Luján</h2>
+        <p>Estamos a tu disposición para revisar tus pólizas actuales sin compromiso y optimizar tus costos y coberturas.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Organización Musso Seguros</h3>
+          <p style="color: var(--slate-600); font-size: 0.92rem; margin-top: 6px;">
+            Productores Asesores de Seguros · Héctor y Mariano Musso
+          </p>
+
+          <ul class="contact-list">
+            <li class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h4>Dirección</h4>
+                <p>Dr. Mariano Moreno 760, B6700 Luján, Provincia de Buenos Aires</p>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>Teléfonos y WhatsApp</h4>
+                <p>
+                  Fijo: <a href="tel:+542323422175">(02323) 42-2175</a><br />
+                  WhatsApp Directo: <a href="https://wa.me/5492323422175" target="_blank" rel="noopener noreferrer">+54 9 2323 42-2175</a>
+                </p>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="contact-icon">🕒</div>
+              <div>
+                <h4>Horario de Atención</h4>
+                <p>Lunes a Viernes de 8:30 a 16:30 hs</p>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="contact-icon">🌐</div>
+              <div>
+                <h4>Sitio Oficial</h4>
+                <p>www.mussoseguros.com.ar</p>
+              </div>
+            </li>
+          </ul>
+
+          <div style="margin-top: 28px;">
+            <a href="https://wa.me/5492323422175?text=Hola%20Musso%20Seguros,%20quiero%20coordinar%20una%20consulta." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="width: 100%;">
+              Iniciar Chat por WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="map-wrap">
+          <iframe
+            title="Ubicación Musso Seguros - Mariano Moreno 760, Luján"
+            src="https://www.google.com/maps?q=Mariano+Moreno+760,+Lujan,+Buenos+Aires,+Argentina&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-group">
+            <div class="logo-mark" style="background: var(--accent-gold); color: var(--navy-950);">M</div>
+            <div class="logo-text">
+              <span class="logo-title" style="color: var(--white);">MUSSO SEGUROS</span>
+              <span class="logo-sub" style="color: rgba(255,255,255,0.65);">Organización Musso · Sancor Seguros</span>
+            </div>
+          </div>
+          <p>
+            Asesoramiento profesional en seguros patrimoniales, de personas y empresas en Luján y toda la Provincia de Buenos Aires.
+          </p>
+        </div>
+
+        <div>
+          <h4>Coberturas</h4>
+          <ul class="footer-links">
+            <li><a href="#coberturas">Automotor y Pick-Ups</a></li>
+            <li><a href="#coberturas">Hogar Combinado</a></li>
+            <li><a href="#coberturas">Vida y Salud</a></li>
+            <li><a href="#coberturas">Integral Empresas</a></li>
+            <li><a href="#coberturas">Agro y Maquinaria</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Accesos Rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="#cotizar">Cotizar Online</a></li>
+            <li><a href="#institucional">Sobre Nosotros</a></li>
+            <li><a href="#siniestros">Guía de Siniestros</a></li>
+            <li><a href="#contacto">Ubicación en Luján</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Organismo de Control</h4>
+          <div class="ssn-box">
+            <strong>Superintendencia de Seguros de la Nación (SSN)</strong><br />
+            Atención al asegurado: 0800-666-8400<br />
+            www.argentina.gob.ar/ssn<br />
+            Productores Asesores de Seguros Matriculados.
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Musso Seguros — Organización Musso Sancor Seguros. Todos los derechos reservados.</span>
+        <span>Mariano Moreno 760, Luján, Buenos Aires.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/5492323422175?text=Hola%20Musso%20Seguros,%20quisiera%20hacer%20una%20consulta."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Contactar por WhatsApp"
+    title="Escribinos por WhatsApp"
+  >
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
